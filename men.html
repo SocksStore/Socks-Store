@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>قسم الرجال - H&S-Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page-men">
+  <header class="site-header">
+    <div class="logo">🧦 H&S-Store</div>
+
+    <div class="contact-icons">
+      <a href="https://wa.me/201098814769" target="_blank" title="تواصل على واتساب">🟢</a>
+      <a href="mailto:eslamsofian276@gmail.com" title="أرسل لنا إيميل">✉️</a>
+    </div>
+
+    <nav class="nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="men.html" class="active">رجالي</a>
+      <a href="women.html">حريمي</a>
+      <a href="kids.html">أطفالي</a>
+      <a href="contact.html">تواصل معنا</a>
+      <a href="cart.html">🛒 السلة <span id="cart-count">0</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <h1 class="section-title">🧍‍♂️ قسم الرجال</h1>
+    <div class="product-grid">
+
+      <div class="product">
+        <img src="images/men/sport1.jpg" alt="شراب رياضي">
+        <h3>شراب رياضي</h3>
+        <p>شراب رجالي رياضي خامة قطن 100% مناسب للجري والرياضة اليومية.</p>
+        <span class="price">60 جنيه</span>
+        <button onclick="addToCart('شراب رياضي', 60)">أضف للسلة</button>
+      </div>
+
+      <div class="product">
+        <img src="images/men/sport2.jpg" alt="شراب كلاسيك">
+        <h3>شراب كلاسيك</h3>
+        <p>شراب رجالي كلاسيك مريح، مناسب للاستخدام اليومي والمناسبات.</p>
+        <span class="price">50 جنيه</span>
+        <button onclick="addToCart('شراب كلاسيك', 50)">أضف للسلة</button>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 H&S-Store - قسم الرجال</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

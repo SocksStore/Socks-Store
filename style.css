@@ -1,0 +1,189 @@
+/* إعداد عام للموقع */
+body {
+  font-family: "Cairo", sans-serif;
+  margin: 0;
+  padding: 0;
+  direction: rtl;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+/* الرأس */
+.site-header {
+  background-color: #222;
+  color: #fff;
+  padding: 15px 0;
+}
+
+.logo {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+.nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav a.active,
+.nav a:hover {
+  color: #ffd700;
+}
+
+/* تذييل الصفحة */
+.site-footer {
+  background-color: #222;
+  color: white;
+  padding: 15px 0;
+  margin-top: 40px;
+}
+
+/* زر رئيسي */
+.btn-main {
+  display: inline-block;
+  background-color: #222;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 25px;
+  font-size: 1.2em;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-main:hover {
+  background-color: #444;
+}
+
+/* المنتجات */
+.product-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin: 30px;
+}
+
+.product {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  padding: 15px;
+  width: 250px;
+  transition: transform 0.3s ease;
+}
+
+.product:hover {
+  transform: scale(1.05);
+}
+
+.product img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.product h3 {
+  margin: 10px 0 5px;
+}
+
+.price {
+  display: block;
+  margin: 5px 0;
+  color: #222;
+  font-weight: bold;
+}
+
+button,
+.btn-small {
+  background-color: #222;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 20px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+button:hover,
+.btn-small:hover {
+  background-color: #555;
+}
+
+/* صفحة البداية */
+.page-home {
+  background-color: #ffffff;
+  color: #222;
+}
+
+.hero {
+  padding: 60px 20px;
+}
+
+.hero h1 {
+  font-size: 2em;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  color: #555;
+  margin-bottom: 25px;
+}
+
+/* صفحة الرجال */
+.page-men {
+  background-color: #111;
+  color: white;
+}
+
+.page-men .product {
+  background-color: #222;
+  color: white;
+}
+
+.page-men button {
+  background-color: #444;
+}
+
+.page-men button:hover {
+  background-color: #666;
+}
+
+/* صفحة الحريمي */
+.page-women {
+  background-color: #ffe6f2;
+  color: #222;
+}
+
+.page-women .product {
+  background-color: white;
+  border: 2px solid #ffb6c1;
+}
+
+.page-women button {
+  background-color: #ff5fa2;
+}
+
+.page-women button:hover {
+  background-color: #ff82b8;
+}
+
+/* صفحة الأطفال */
+.page-kids {
+  background-color: #cceeff; /* بيبي بلو 💙 */
+  color: #222;
+}
+
+.page-kids .product {
+  background-color: white;
+  border: 2px solid #80d4ff;
+}
+
+.page-kids button {
+  background-color: #0099ff;
+}
+
+.page-kids button:hover {
+  background-color: #33adff;
+}

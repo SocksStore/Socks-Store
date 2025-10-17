@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>قسم الأطفال - H&S-Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page-kids">
+  <header class="site-header">
+    <div class="logo">🧦 H&S-Store</div>
+
+    <div class="contact-icons">
+      <a href="https://wa.me/201098814769" target="_blank" title="تواصل على واتساب">🟢</a>
+      <a href="mailto:eslamsofian276@gmail.com" title="أرسل لنا إيميل">✉️</a>
+    </div>
+
+    <nav class="nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="men.html">رجالي</a>
+      <a href="women.html">حريمي</a>
+      <a href="kids.html" class="active">أطفالي</a>
+      <a href="contact.html">تواصل معنا</a>
+      <a href="cart.html">🛒 السلة <span id="cart-count">0</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <h1 class="section-title">🧒🏻 قسم الأطفال</h1>
+    <div class="product-grid">
+
+      <div class="product">
+        <img src="images/kids/kid1.jpg" alt="شراب أطفال">
+        <h3>شراب أطفال</h3>
+        <p>شراب لطيف بخامة ناعمة تناسب الصغار.</p>
+        <span class="price">45 جنيه</span>
+        <button onclick="addToCart('شراب أطفال', 45)">أضف للسلة</button>
+      </div>
+
+      <!-- ممكن تضيف منتجات أخرى بنفس الطريقة -->
+      <!--
+      <div class="product">
+        <img src="images/kids/kid2.jpg" alt="شراب أطفال 2">
+        <h3>شراب أطفال 2</h3>
+        <p>وصف المنتج...</p>
+        <span class="price">50 جنيه</span>
+        <button onclick="addToCart('شراب أطفال 2', 50)">أضف للسلة</button>
+      </div>
+      -->
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 H&S-Store - قسم الأطفال</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
